@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.lowtoxgear/storefront",
+  "title": "Lowtoxgear Storefront",
+  "description": "Read-only catalogue MCP for Lowtoxgear — Australian low-tox lifestyle brand. 5 tools.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/lowtoxgear/lowtoxgear-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.lowtoxgear.com/mcp"
+    }
+  ]
+}
